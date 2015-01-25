@@ -38,6 +38,14 @@ The protocol is composed of:
 
 ## Contents
 
+This wiki on Github is mainly aiming at helping developers
+understanding ejabberd code and learn how to improve and customize the
+code on their own, and possibly become an ejabberd contributor.
+
+For managing and administering an ejabberd server, the extremely
+comprehensive ejabberd documentation is still the main reference:
+[ejabberd Installation and Operation Guide](http://www.process-one.net/docs/ejabberd/guide_en.html)
+
 - [Getting started](wiki/Getting-started) is a step-by-step guide on how to:
   * Build ejabberd from source to help on the development process
   * Perform basic configuration

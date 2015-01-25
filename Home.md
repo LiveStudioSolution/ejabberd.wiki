@@ -1,13 +1,44 @@
-Hello,
+We are constantly trying to improve ejabberd documentation and
+up-to-date to help you get a better idea on how to use
+[ejabberd](http://www.process-one.net/en/ejabberd), how to contribute
+and help the project.
 
-Welcome to the ejabberd wiki!
+## What is ejabberd ?
 
-1. Supported Erlang versions
+ejabberd is an ubiquitous, massively scalable messaging server
+supporting XMPP open standards.
 
-- ejabberd 1.1.*: R9C-2 up to R12B-5.
-- ejabberd 2.0.*: R10B-9 up to R12B-5. Binary installers use R11B-5
-- ejabberd 2.1.4-: R10B-9 up to R13B. Binary installers use R12B-4
-- ejabberd 2.1.5+: R10B-9 up to R14B04. Binary installers use R12B-5
-- ejabberd 2.1.10+: R10B-9 up to R15B. Binary installers use R14B04
-- ejabberd 3.0.0-alpha-*: R12B-5, up to R15B. Binary installers use R14B04
-- ejabberd 13.03-beta1: R15, up to R16. Binary installers will use R15B03-1
+It has been use in the following industries to build large scale
+mission critical services:
+- Mobile messaging and VoIP
+- Social networks
+- Machine-to-Machine / Internet of Things (IoT)
+- Finance
+- Home automation
+- Alert services
+- ...
+
+## XMPP
+
+XMPP stands for eXtensible Messaging and Presence Protocol. It is a
+protocol standardized by the
+[IETF](http://www.ietf.org](http://www.ietf.org) (Internet Engineering
+Task Force).
+
+The protocol is composed of:
+
+- A standard corpus, defined in official
+  [RFC specifications](http://xmpp.org/xmpp-protocols/rfcs/).
+
+- An extremely large sets of extensions defined by the
+  [XMPP Standard Foundation](http://www.xmpp.org).  Extensions should
+  cover most of your needs regarding messaging features and before
+  decided to write your extension, you should get familiar with the
+  one that have been already defined.
+
+## Contents
+
+- [Getting started](wiki/Getting-started) is a step-by-step guide on how to:
+  * Build ejabberd from source to help on the development process
+  * Perform basic configuration
+  * Use the main administration script, `ejabberdctl`

@@ -22,7 +22,7 @@ mission critical services:
 
 XMPP stands for eXtensible Messaging and Presence Protocol. It is a
 protocol standardized by the
-[IETF](http://www.ietf.org](http://www.ietf.org) (Internet Engineering
+[IETF](http://www.ietf.org) (Internet Engineering
 Task Force).
 
 The protocol is composed of:

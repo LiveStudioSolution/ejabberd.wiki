@@ -30,11 +30,11 @@ The protocol is composed of:
 - A standard corpus, defined in official
   [RFC specifications](http://xmpp.org/xmpp-protocols/rfcs/).
 
-- An extremely large sets of extensions defined by the
+- An extremely large set of extensions defined by the
   [XMPP Standard Foundation](http://www.xmpp.org).  Extensions should
-  cover most of your needs regarding messaging features and before
-  decided to write your extension, you should get familiar with the
-  one that have been already defined.
+  cover most of your needs regarding messaging features.  Before you
+  decide to write your own extension, you should get familiar with those
+  that have been defined already.
 
 ## Contents
 
